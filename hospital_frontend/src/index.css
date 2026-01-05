@@ -1,0 +1,21 @@
+/* .noto-serif-display-font {
+  font-family: "Noto Serif Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: italic;
+  font-variation-settings: "wdth" 100;
+} */
+
+body{
+    font-family: 'Noto Serif Display', sans-serif;
+    font-weight: 900;
+    font-style: italic;
+    font-variation-settings: "wdth" 100;
+    font-optical-sizing: auto;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
